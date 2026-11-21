@@ -16,7 +16,7 @@
 
 ### 🌷 A Little About Me
 
-Hello! I'm Dikshika, an aspiring Full-Stack Developer passionate about technology and continuous learning.
+Hello! I'm Dikshika, an aspiring Full-Stack Developer(ICT Undergraduate Student) passionate about technology and continuous learning.
 
 - 💻 Exploring modern web development and full-stack technologies.
 - 🌱 Currently learning MERN Stack, Next.js and TypeScript.
