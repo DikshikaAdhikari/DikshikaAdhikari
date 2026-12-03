@@ -1,89 +1,140 @@
 
- <div align="center">
+ 
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:DBEAFE,50:BAE6FD,100:A5B4FC&height=200&section=header&text=Dikshika%20Adhikari&fontSize=46&fontColor=26354D&animation=fadeIn&fontAlignY=38&desc=ASPIRING%20FULL-STACK%20DEVELOPER&descSize=15&descAlignY=60&descColor=475569" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:BFDBFE,45:BAE6FD,100:C4B5FD&height=220&section=header&text=Dikshika%20Adhikari&fontSize=48&fontColor=26354D&animation=fadeIn&fontAlignY=36&desc=ASPIRING%20FULL-STACK%20DEVELOPER%20%7C%20ICT%20STUDENT&descSize=14&descAlignY=58&descColor=475569" width="100%" />
 
-### Building ideas into digital experiences ✨
+<br/>
 
-*Learning, creating and growing one project at a time.*
+<a href="https://github.com/DikshikaAdhikari">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=64748B&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!+%F0%9F%91%8B;Turning+ideas+into+digital+experiences;Learning+%E2%80%A2+Building+%E2%80%A2+Growing;Exploring+the+world+of+Full-Stack+Development" />
+</a>
 
-[![GitHub](https://img.shields.io/badge/GitHub-My%20Projects-334155?style=flat-square&logo=github)](https://github.com/DikshikaAdhikari)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-64748B?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/dikshika-adhikari-66857b411/)
+### ✨ Building ideas into digital experiences
+
+*Curious mind. Creative thinking. Continuous learning.*
+
+<br/>
+
+<a href="https://github.com/DikshikaAdhikari"><img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-334155?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/dikshika-adhikari-66857b411/"><img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-64748B?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 
 </div>
 
 ---
 
-### 🌷 A Little About Me
+## 🌷 About Me
 
-Hello! I'm Dikshika, an aspiring Full-Stack Developer(ICT Undergraduate Student) passionate about technology and continuous learning.
+Hello! I'm **Dikshika Adhikari**, an ICT undergraduate student and aspiring Full-Stack Developer from Nepal.
 
-- 💻 Exploring modern web development and full-stack technologies.
-- 🌱 Currently learning MERN Stack, Next.js and TypeScript.
-- 🤖 Interested in AI integrations and intelligent applications.
-- 🚀 Building practical projects to strengthen my development skills.
-- 🤝 Open to internships, collaborations and new opportunities.
+I'm passionate about creating meaningful digital experiences, solving problems through technology and continuously improving my development skills.
 
-### 💻 My Tech Stack
+- 💻 Exploring Full-Stack Web Development.
+- 🌱 Currently learning the MERN Stack, Next.js and TypeScript.
+- 🤖 Interested in Artificial Intelligence and AI-powered applications.
+- 🚀 Building real-world projects and improving my coding skills.
+- 🤝 Open to internships, collaborations and exciting opportunities.
+
+---
+
+## 🛠️ Technologies & Tools
 
 **Frontend Development**
 
-<p align="left">
+<p>
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=light" />
 </p>
 
 **Backend & Database**
 
-<p align="left">
+<p>
 <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgresql,mysql,prisma,supabase&theme=light" />
 </p>
 
-**Development Tools**
+**Tools & Development Environment**
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,pnpm,npm&theme=light" />
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,pnpm,npm,postman&theme=light" />
 </p>
-
-### ✨ What I'm Exploring
-
-| Area | Current Focus |
-|---|---|
-| Web Development | MERN Stack |
-| Frontend | React, Next.js, TypeScript |
-| Backend | Node.js, Express, REST APIs |
-| Database | MongoDB, PostgreSQL, Prisma |
-| AI | AI Integrations, Agent Workflows |
-
-### 🌱 My Developer Journey
-
-*Turning curiosity into skills and ideas into projects.*
-
-- Strengthening my full-stack development fundamentals.
-- Learning to build scalable and user-friendly applications.
-- Exploring AI-assisted development with Antigravity and Codex.
-- Working towards production-ready projects.
 
 ---
 
-### 💌 Let's Connect
+## 💡 What I'm Currently Exploring
 
-<p align="center">
-<a href="https://github.com/DikshikaAdhikari"><img src="https://img.shields.io/badge/GitHub-334155?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/dikshika-adhikari-66857b411/"><img src="https://img.shields.io/badge/LinkedIn-64748B?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:deekshikaadhikari@gmail.com"><img src="https://img.shields.io/badge/Email-818CF8?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
+| Domain | Learning & Exploring |
+|:---|:---|
+| Frontend | React.js, Next.js, TypeScript |
+| Backend | Node.js, Express.js, REST APIs |
+| Database | MongoDB, PostgreSQL, Prisma |
+| AI & Automation | AI Integrations, Agent Workflows |
+| Development | Git, GitHub, Antigravity, Codex |
 
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=DikshikaAdhikari&label=Profile%20Views&color=93C5FD&style=flat-square" />
-</p>
+---
+
+## 🚀 Projects & Development Journey
+
+I believe the best way to learn development is by building.
+
+Currently focusing on:
+
+- 🏥 Hospital Management System – Developing a role-based healthcare management platform.
+- 💼 Job Portal System – Building a platform connecting job seekers and recruiters.
+- 🌐 Personal Development – Exploring modern frontend design and backend architecture.
+
+[Explore my GitHub repositories →](https://github.com/DikshikaAdhikari?tab=repositories)
+
+---
+
+## 📊 GitHub Statistics
 
 <div align="center">
 
-**Thanks for visiting my profile! 💙**
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=DikshikaAdhikari&show_icons=true&theme=default&hide_border=true&title_color=64748b&icon_color=818cf8&text_color=475569&bg_color=ffffff" />
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=DikshikaAdhikari&theme=default&hide_border=true&ring=818CF8&fire=60A5FA&currStreakLabel=64748B&background=FFFFFF" />
+
+<br/>
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DikshikaAdhikari&layout=compact&theme=default&hide_border=true&title_color=64748b&text_color=475569&bg_color=ffffff" />
+
+</div>
+
+---
+
+## 🌱 My Developer Philosophy
+
+<div align="center">
+
+*"Great things are built one line of code at a time."*
+
+**Learn → Build → Break → Fix → Improve → Repeat.**
+
+</div>
+
+---
+
+## 💌 Let's Connect!
+
+I'm always happy to connect with fellow developers, learn from experienced professionals and explore new opportunities.
+
+<div align="center">
+
+<a href="https://github.com/DikshikaAdhikari"><img src="https://img.shields.io/badge/GitHub-334155?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/dikshika-adhikari-66857b411/"><img src="https://img.shields.io/badge/LinkedIn-64748B?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:deekshikaadhikari@gmail.com"><img src="https://img.shields.io/badge/Email-818CF8?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=DikshikaAdhikari&label=PROFILE%20VISITORS&color=93C5FD&style=for-the-badge" />
+
+<br/><br/>
+
+### 💙 Thanks for visiting my profile!
 
 *Keep learning. Keep building. Keep growing.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:DBEAFE,50:BAE6FD,100:A5B4FC&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:BFDBFE,45:BAE6FD,100:C4B5FD&height=120&section=footer" width="100%" />
 
 </div>
+
 
