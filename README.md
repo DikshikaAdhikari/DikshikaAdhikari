@@ -1,30 +1,32 @@
+ <div align="center">
 
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:BFDBFE,50:BAE6FD,100:C4B5FD&height=230&section=header&text=Dikshika%20Adhikari&fontSize=50&fontColor=26354D&animation=fadeIn&fontAlignY=36&desc=FULL-STACK%20DEVELOPER%20%7C%20ICT%20STUDENT&descSize=15&descAlignY=58&descColor=475569" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:BFDBFE,45:BAE6FD,100:C4B5FD&height=220&section=header&text=Dikshika%20Adhikari&fontSize=48&fontColor=26354D&animation=fadeIn&fontAlignY=36&desc=ASPIRING%20FULL-STACK%20DEVELOPER%20%7C%20ICT%20STUDENT&descSize=14&descAlignY=58&descColor=475569" width="100%" />
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=64748B&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Dikshika+Adhikari+%F0%9F%91%8B;Passionate+about+Building+Web+Experiences;Turning+Ideas+Into+Reality+%F0%9F%92%BB;Learning+%E2%80%A2+Building+%E2%80%A2+Growing" />
+
+<br/><br/>
+
+**Aspiring Full-Stack Developer | MERN Stack Enthusiast**
+
+*Passionate about technology, creative problem-solving, and building meaningful digital experiences.*
 
 <br/>
 
 <a href="mailto:deekshikaadhikari@gmail.com">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=64748B&center=true&vCenter=true&width=600&lines=Welcome+to+my+Profile!+%F0%9F%91%8B;Turning+ideas+into+digital+experiences;Learning+%E2%80%A2+Building+%E2%80%A2+Growing;Exploring+the+world+of+Full-Stack+Development" />
+<img src="https://img.shields.io/badge/Email-Contact%20Me-BFDBFE?style=for-the-badge&logo=gmail&logoColor=white&labelColor=64748B" />
 </a>
-
-<br/>
-
-<a href="mailto:deekshikaadhikari@gmail.com">
-  <img src="https://img.shields.io/badge/Email-deekshikaadhikari%40gmail.com-BFDBFE?style=for-the-badge&logo=gmail&logoColor=white&labelColor=64748B" />
+<a href="https://github.com/DikshikaAdhikari">
+<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-334155?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/dikshika-adhikari-66857b411/">
+<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-64748B?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 <br/><br/>
 
-### ✨ Building ideas into digital experiences
-
-*Curious mind. Creative thinking. Continuous learning.*
-
-<br/>
-
-<a href="https://github.com/DikshikaAdhikari"><img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-334155?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/dikshika-adhikari-66857b411/"><img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-64748B?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<img src="https://komarev.com/ghpvc/?username=DikshikaAdhikari&label=PROFILE%20VIEWS&color=BFDBFE&style=flat-square" />
 
 </div>
 
