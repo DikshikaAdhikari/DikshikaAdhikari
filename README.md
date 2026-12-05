@@ -9,8 +9,13 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=64748B&center=true&vCenter=true&width=600&lines=Welcome+to+my+Profile!+%F0%9F%91%8B;Turning+ideas+into+digital+experiences;Learning+%E2%80%A2+Building+%E2%80%A2+Growing;Exploring+the+world+of+Full-Stack+Development" />
 </a>
 
-</div>
+<br/>
 
+<a href="mailto:deekshikaadhikari@gmail.com">
+  <img src="https://img.shields.io/badge/Email-deekshikaadhikari%40gmail.com-BFDBFE?style=for-the-badge&logo=gmail&logoColor=white&labelColor=64748B" />
+</a>
+
+<br/><br/>
 
 ### ✨ Building ideas into digital experiences
 
