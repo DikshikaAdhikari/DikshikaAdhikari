@@ -1,15 +1,15 @@
 
- 
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:BFDBFE,45:BAE6FD,100:C4B5FD&height=220&section=header&text=Dikshika%20Adhikari&fontSize=48&fontColor=26354D&animation=fadeIn&fontAlignY=36&desc=ASPIRING%20FULL-STACK%20DEVELOPER%20%7C%20ICT%20STUDENT&descSize=14&descAlignY=58&descColor=475569" width="100%" />
 
 <br/>
 
-<a href="mailto:your-email@gmail.com">
+<a href="mailto:deekshikaadhikari@gmail.com">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=64748B&center=true&vCenter=true&width=600&lines=Welcome+to+my+Profile!+%F0%9F%91%8B;Turning+ideas+into+digital+experiences;Learning+%E2%80%A2+Building+%E2%80%A2+Growing;Exploring+the+world+of+Full-Stack+Development" />
 </a>
 
+</div>
 
 
 ### ✨ Building ideas into digital experiences
