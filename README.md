@@ -17,9 +17,7 @@
 <a href="mailto:deekshikaadhikari@gmail.com">
 <img src="https://img.shields.io/badge/Email-Contact%20Me-BFDBFE?style=for-the-badge&logo=gmail&logoColor=white&labelColor=64748B" />
 </a>
-<a href="https://github.com/DikshikaAdhikari">
-<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-334155?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+
 <a href="https://www.linkedin.com/in/dikshika-adhikari-66857b411/">
 <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-64748B?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
