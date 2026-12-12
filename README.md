@@ -28,9 +28,7 @@
 
 <br/><br/>
 
-<a href="https://dikshikaportfolio.vercel.app/">**Explore My Portfolio →**</a>
 
-<br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=DikshikaAdhikari&label=PROFILE%20VIEWS&color=BFDBFE&style=flat-square" />
 
